@@ -89,6 +89,10 @@ Nebula Aura Theme includes four carefully crafted variants:
 | [Cursor](https://cursor.com/) | Full |
 | [Antigravity](https://antigravity.google/) | Full |
 
+## Agents Window
+
+Cursor, Antigravity and current VS Code agent surfaces use their own colors, separate from the classic editor UI. Nebula themes those panels too — when checking contrast, open the **Agents Window** as well as the editor.
+
 ## Install from VSIX
 
 To install the extension locally, download the `.vsix` file from [GitHub Releases](https://github.com/luismpenholato/nebula-aura-theme/releases).
