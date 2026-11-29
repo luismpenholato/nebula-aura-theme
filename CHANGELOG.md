@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.0.9] - 2026-11-29
+
+### Added
+
+- Newer VS Code Agents Window colors (`agents.*`, chat input, badges, session list and update-button surfaces).
+- Dependabot updates for npm and GitHub Actions.
+
+### Changed
+
+- Simplified the README Agents Window guidance for marketplace readers.
+- Updated packaging tooling (`@vscode/vsce`, `ovsx`).
+
 ## [0.0.8] - 2026-08-30
 
 ### Added
